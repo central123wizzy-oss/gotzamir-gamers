@@ -1,0 +1,46 @@
+{
+  "app": "GOTZamir Gamers",
+  "version": "1.0.0",
+  "games": [
+    {
+      "id": 1,
+      "name": "eFootball",
+      "category": "Sports",
+      "image": "https://play-lh.googleusercontent.com/",
+      "link": "https://play.google.com/store/apps/details?id=jp.konami.pesam",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "PUBG Mobile",
+      "category": "Action",
+      "image": "",
+      "link": "https://play.google.com/store/apps/details?id=com.tencent.ig",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "Asphalt Legends",
+      "category": "Racing",
+      "image": "",
+      "link": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "GTA V",
+      "category": "Action",
+      "image": "",
+      "link": "https://www.rockstargames.com/gta-v",
+      "featured": true
+    },
+    {
+      "id": 5,
+      "name": "Call of Duty Mobile",
+      "category": "Action",
+      "image": "",
+      "link": "https://play.google.com/store/apps/details?id=com.activision.callofduty.shooter",
+      "featured": true
+    }
+  ]
+}
